@@ -2,17 +2,8 @@
 
 A CLI wrapper for making kubernetes commands much easier
 
-## Build
-
-Before building the tool, install `rust` and `cargo`
-
-On Linux and macOS systems, this is done as follows:
-
-```
-curl https://sh.rustup.rs -sSf | sh
-```
-
-
+## Demo
+![demo](demo.gif)
 
 ## Installation
 
@@ -24,7 +15,15 @@ brew install kctl
 
 **Manual**
 
-Run
+Before building the tool, install `rust` and `cargo`
+
+On Linux and macOS systems, this is done as follows:
+
+```
+curl https://sh.rustup.rs -sSf | sh
+```
+
+Then run
 
 ```
 cargo build --release 
@@ -32,14 +31,17 @@ cargo build --release
 
 You will find the binary in /target folder
 
+Update permission 
+
 ```
 chmod a+x kctl
 ```
 
+Move the binary to `/usr/local/bin` to make it executable from any terminal window 
+
 ```
 mov kctl /usr/local/bin
 ```
-
 
 
 ## Kubernetes commands 
