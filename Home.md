@@ -2,8 +2,6 @@
 
 A CLI wrapper for making kubernetes commands much easier
 
-## Demo
-![demo](demo.gif)
 
 ## Installation
 
